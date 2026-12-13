@@ -1,0 +1,9 @@
+<resources>
+    <fonts>
+        <font id="Time" filename="time.fnt" antialias="true" />
+        <font id="Medium" filename="medium.fnt" antialias="true" />
+        <font id="Temp" filename="temp.fnt" antialias="true" />
+        <font id="Small" filename="small.fnt" antialias="true" />
+        <font id="Badge" filename="badge.fnt" antialias="true" />
+    </fonts>
+</resources>

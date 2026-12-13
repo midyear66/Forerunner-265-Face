@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application id="8e25f1f6-0a38-4fe5-a2db-f6ddab825265" type="watchface" name="@Strings.AppName" entry="ForerunnerFaceApp" launcherIcon="@Drawables.LauncherIcon" minApiLevel="4.2.0">
+        <iq:products>
+            <iq:product id="fr265" />
+        </iq:products>
+        <iq:permissions>
+            <iq:uses-permission id="SensorHistory" />
+            <iq:uses-permission id="ComplicationSubscriber" />
+        </iq:permissions>
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>
